@@ -8,7 +8,7 @@ A short handbook in six chapters on what Dubai's open data and official rules sa
 one or two of Taza's open datasets, with the main figures, a chart, what the figures leave out and links to the tables
 and official sources behind them.
 
-**[Read it online](https://dubai-open-data-handbook.readthedocs.io/)** · [Chapters on GitHub](docs/index.md) ·
+**[Read the chapters](docs/index.md)** · [Edition on Read the Docs](https://dubai-open-data-handbook.readthedocs.io/) ·
 [How to credit](#how-to-credit)
 
 [![Rental yield before and after the service charge in 26 areas of Dubai](docs/img/dubai-net-yields-service-charge-drag.svg)](docs/05-net-yields-and-eibor.md)

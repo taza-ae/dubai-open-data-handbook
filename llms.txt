@@ -11,7 +11,8 @@ Credit line: Source: Taza (https://taza.ae), dubai-open-data-handbook
 - Reference information, not legal, tax or investment advice.
 
 ## Chapters
-- [Overview](https://dubai-open-data-handbook.readthedocs.io/en/latest/)
+- [Overview](https://github.com/taza-ae/dubai-open-data-handbook/blob/main/docs/index.md)
+- [Edition on Read the Docs](https://dubai-open-data-handbook.readthedocs.io/en/latest/)
 - [1. Buying a home, compared with eight places](https://github.com/taza-ae/dubai-open-data-handbook/blob/main/docs/01-buying-fees-compared.md)
 - [2. Renting: the cash before the keys](https://github.com/taza-ae/dubai-open-data-handbook/blob/main/docs/02-move-in-costs-and-tenancy.md)
 - [3. Property law since 2006](https://github.com/taza-ae/dubai-open-data-handbook/blob/main/docs/03-property-law-timeline.md)
