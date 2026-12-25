@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 740" width="1200" height="740" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748B"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="740" fill="#F8FAFC" rx="16"/>
+  <rect x="0" y="0" width="1200" height="104" fill="#0B1D33" rx="16"/>
+  <rect x="0" y="80" width="1200" height="24" fill="#0B1D33"/>
+  <text x="48" y="46" fill="#FFFFFF" font-size="26" font-weight="700">Cash Before the Keys: Dubai Tenancy Move-In Process &amp; Cost Fate</text>
+  <text x="48" y="78" fill="#94A3B8" font-size="15">Step-by-step system dependencies + example unfurnished flat at AED 85,000/yr (4 cheques, broker) · Verified 17 Dec 2026</text>
+  <text x="1152" y="46" text-anchor="end" fill="#FFFFFF" font-size="22" font-weight="800">taza<tspan fill="#F97316">.ae</tspan></text>
+  <rect x="48" y="134" width="256" height="178" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" rx="12"/>
+  <rect x="48" y="134" width="256" height="38" fill="#0B1D33" rx="12"/>
+  <rect x="48" y="160" width="256" height="12" fill="#0B1D33"/>
+  <text x="62" y="159" fill="#FFFFFF" font-size="15" font-weight="700">1. Lease &amp; Cheques</text>
+  <text x="62" y="194" fill="#475569" font-size="12" font-weight="600">Sign unified tenancy contract</text>
+  <text x="62" y="224" fill="#0F172A" font-size="13">• 1st rent cheque: AED 21,250</text>
+  <text x="62" y="252" fill="#0F172A" font-size="13">• Security deposit: 5% custom (AED 4,250)</text>
+  <text x="62" y="280" fill="#0F172A" font-size="13">• Broker fee: 5% + 5% VAT (AED 4,462.50)</text>
+  <line x1="307" y1="223.0" x2="326" y2="223.0" stroke="#64748B" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="330" y="134" width="256" height="178" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" rx="12"/>
+  <rect x="330" y="134" width="256" height="38" fill="#0D9488" rx="12"/>
+  <rect x="330" y="160" width="256" height="12" fill="#0D9488"/>
+  <text x="344" y="159" fill="#FFFFFF" font-size="15" font-weight="700">2. Ejari Registration</text>
+  <text x="344" y="194" fill="#475569" font-size="12" font-weight="600">Requires signed contract + Emirates ID</text>
+  <text x="344" y="224" fill="#0F172A" font-size="13">• Online (Dubai REST): AED 177.75</text>
+  <text x="344" y="252" fill="#0F172A" font-size="13">• Trustee centre: AED 220.00</text>
+  <text x="344" y="280" fill="#0F172A" font-size="13">• Paid on signup &amp; every renewal</text>
+  <line x1="589" y1="223.0" x2="608" y2="223.0" stroke="#64748B" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="612" y="134" width="256" height="178" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" rx="12"/>
+  <rect x="612" y="134" width="256" height="38" fill="#0284C7" rx="12"/>
+  <rect x="612" y="160" width="256" height="12" fill="#0284C7"/>
+  <text x="626" y="159" fill="#FFFFFF" font-size="15" font-weight="700">3. DEWA Activation</text>
+  <text x="626" y="194" fill="#475569" font-size="12" font-weight="600">Link issued only AFTER Ejari</text>
+  <text x="626" y="224" fill="#0F172A" font-size="13">• Refundable deposit: AED 2,000 (flat)</text>
+  <text x="626" y="252" fill="#0F172A" font-size="13">• (AED 4,000 for villas)</text>
+  <text x="626" y="280" fill="#0F172A" font-size="13">• Small meter activation: AED 155</text>
+  <line x1="871" y1="223.0" x2="890" y2="223.0" stroke="#64748B" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="894" y="134" width="256" height="178" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" rx="12"/>
+  <rect x="894" y="134" width="256" height="38" fill="#F97316" rx="12"/>
+  <rect x="894" y="160" width="256" height="12" fill="#F97316"/>
+  <text x="908" y="159" fill="#FFFFFF" font-size="15" font-weight="700">4. Keys &amp; Supply On</text>
+  <text x="908" y="194" fill="#475569" font-size="12" font-weight="600">Supply within ~15 working hours</text>
+  <text x="908" y="224" fill="#0F172A" font-size="13">• Monthly 5% Housing Fee on DEWA</text>
+  <text x="908" y="252" fill="#0F172A" font-size="13">• Year 2 extra drops: 10.64% → 5.21%</text>
+  <text x="908" y="280" fill="#0F172A" font-size="13">• Move-out DEWA close: AED 145</text>
+  <text x="48" y="352" fill="#0F172A" font-size="18" font-weight="700">Where the AED 32,295.25 Before Keys Actually Goes (AED 85,000/yr Flat)</text>
+  <rect x="48.0" y="370" width="726.4" height="46" fill="#0B1D33"/>
+  <text x="411.2" y="399" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">65.8% · AED 21,250.00</text>
+  <rect x="774.4" y="370" width="213.7" height="46" fill="#0D9488"/>
+  <text x="881.2" y="399" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">19.4% · AED 6,250.00</text>
+  <rect x="988.1" y="370" width="163.9" height="46" fill="#F97316"/>
+  <text x="1070.0" y="399" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">14.8% · AED 4,795.25</text>
+  <rect x="48" y="438" width="352" height="140" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" rx="12"/>
+  <rect x="48" y="438" width="8" height="140" fill="#0B1D33" rx="4"/>
+  <text x="68" y="466" fill="#0B1D33" font-size="14" font-weight="700">Rent Paid Ahead — AED 21,250.00 (65.8%)</text>
+  <text x="68" y="496" fill="#334155" font-size="13">• First quarterly cheque (1 of 4)</text>
+  <text x="68" y="524" fill="#334155" font-size="13">• Residential rent is VAT-exempt (UAE MoF)</text>
+  <text x="68" y="552" fill="#334155" font-size="13">• Remaining 3 cheques post-dated over Year 1</text>
+  <rect x="424" y="438" width="352" height="140" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" rx="12"/>
+  <rect x="424" y="438" width="8" height="140" fill="#0D9488" rx="4"/>
+  <text x="444" y="466" fill="#0D9488" font-size="14" font-weight="700">Comes Back Later — AED 6,250.00 (19.4%)</text>
+  <text x="444" y="496" fill="#334155" font-size="13">• Landlord security deposit: AED 4,250 (Law 26/2007 art. 20)</text>
+  <text x="444" y="524" fill="#334155" font-size="13">• DEWA deposit: AED 2,000 (refunded after final bill)</text>
+  <text x="444" y="552" fill="#334155" font-size="13">• Note: DEWA move-out fee is AED 145 (small meter)</text>
+  <rect x="800" y="438" width="352" height="140" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" rx="12"/>
+  <rect x="800" y="438" width="8" height="140" fill="#F97316" rx="4"/>
+  <text x="820" y="466" fill="#F97316" font-size="14" font-weight="700">Non-Refundable — AED 4,795.25 (14.8%)</text>
+  <text x="820" y="496" fill="#334155" font-size="13">• Broker commission (5% + 5% VAT): AED 4,462.50</text>
+  <text x="820" y="524" fill="#334155" font-size="13">• Ejari online: AED 177.75 (AED 220 at trustee)</text>
+  <text x="820" y="552" fill="#334155" font-size="13">• DEWA activation: AED 155 (125+10+10+10)</text>
+  <rect x="48" y="600" width="1104" height="58" fill="#FEF2F2" stroke="#FECACA" stroke-width="1.5" rx="10"/>
+  <text x="68" y="624" fill="#991B1B" font-size="14" font-weight="700">Disputing an Unreturned Deposit at the Rental Disputes Center (RDC):</text>
+  <text x="68" y="645" fill="#7F1D1D" font-size="13">Fee = 3.5% of claim (AED 500 floor, AED 15,000 cap) + AED 120 online service/knowledge fees → claiming AED 4,250 costs AED 620 (~14.6%).</text>
+  <text x="48" y="722" fill="#0B1D33" font-size="13" font-weight="600">Source: Taza (https://taza.ae/research/dubai-rent-cash-before-keys/) · dubai-move-in-costs · Official DLD, DEWA, RDC, Law 26/2007 · CC BY 4.0</text>
+</svg>

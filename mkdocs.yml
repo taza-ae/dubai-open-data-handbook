@@ -1,0 +1,16 @@
+site_name: Dubai Open Property Data & Rules Handbook
+site_description: Source-cited open reference to Dubai property fees, tenancy move-in costs, net rental yields, satellite coastline, legislation 2006-2026, and 50 open datasets by Taza.
+site_url: https://dubai-property-handbook.readthedocs.io/
+repo_url: https://github.com/taza-ae/dubai-open-data-handbook
+site_author: Taza
+copyright: "Copyright (c) 2026 Taza (info@taza.ae). Data & text under CC BY 4.0."
+theme:
+  name: readthedocs
+nav:
+  - Overview: index.md
+  - 1. Buying Costs Compared (9 Cities): 01-buying-fees-compared.md
+  - 2. Tenancy Move-In Costs & Rules: 02-move-in-costs-and-tenancy.md
+  - 3. Property Law Timeline (2006–2026): 03-property-law-timeline.md
+  - 4. 50 Open Datasets & Tools: 04-open-data-catalog.md
+  - 5. Net Rental Yields & EIBOR: 05-net-yields-and-eibor.md
+  - 6. Satellite Coastline & Makani: 06-coastline-and-makani.md

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif">
+  <rect width="1200" height="660" fill="#F8FAFC" rx="16"/>
+  <rect x="0" y="0" width="1200" height="104" fill="#0B1D33" rx="16"/>
+  <rect x="0" y="80" width="1200" height="24" fill="#0B1D33"/>
+  <text x="48" y="46" fill="#FFFFFF" font-size="26" font-weight="700">Taxes &amp; Government Fees on a USD 1M Home (5 Years, Non-Resident)</text>
+  <text x="48" y="78" fill="#94A3B8" font-size="15">Buy + 5 years letting (5% gross yield) + sell (3%/yr growth), cash, legal defaults · Rates verified 17 Dec 2026</text>
+  <text x="1152" y="46" text-anchor="end" fill="#FFFFFF" font-size="22" font-weight="800">taza<tspan fill="#F97316">.ae</tspan></text>
+  <line x1="210.0" y1="136" x2="210.0" y2="556" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="210.0" y="130" text-anchor="middle" fill="#64748B" font-size="12">0%</text>
+  <line x1="308.7" y1="136" x2="308.7" y2="556" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="308.7" y="130" text-anchor="middle" fill="#64748B" font-size="12">10%</text>
+  <line x1="407.3" y1="136" x2="407.3" y2="556" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="407.3" y="130" text-anchor="middle" fill="#64748B" font-size="12">20%</text>
+  <line x1="506.0" y1="136" x2="506.0" y2="556" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="506.0" y="130" text-anchor="middle" fill="#64748B" font-size="12">30%</text>
+  <line x1="604.7" y1="136" x2="604.7" y2="556" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="604.7" y="130" text-anchor="middle" fill="#64748B" font-size="12">40%</text>
+  <line x1="703.3" y1="136" x2="703.3" y2="556" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="703.3" y="130" text-anchor="middle" fill="#64748B" font-size="12">50%</text>
+  <line x1="802.0" y1="136" x2="802.0" y2="556" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="802.0" y="130" text-anchor="middle" fill="#64748B" font-size="12">60%</text>
+  <line x1="900.7" y1="136" x2="900.7" y2="556" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="900.7" y="130" text-anchor="middle" fill="#64748B" font-size="12">70%</text>
+  <text x="194" y="169" text-anchor="end" fill="#0F172A" font-size="16" font-weight="600">Abu Dhabi</text>
+  <rect x="210" y="151" width="21.7" height="24" fill="#0D9488" rx="5"/>
+  <text x="243.7" y="169" fill="#0F172A" font-size="14" font-weight="700">2.2% <tspan fill="#64748B" font-weight="500">($21,831)</tspan></text>
+  <rect x="28" y="190" width="1144" height="38" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1" rx="8"/>
+  <text x="194" y="215" text-anchor="end" fill="#9A3412" font-size="16" font-weight="700">Dubai</text>
+  <rect x="210" y="197" width="43.4" height="24" fill="#F97316" rx="5"/>
+  <text x="265.4" y="215" fill="#9A3412" font-size="14" font-weight="700">4.4% <tspan fill="#64748B" font-weight="500">($44,471)</tspan></text>
+  <text x="194" y="261" text-anchor="end" fill="#0F172A" font-size="16" font-weight="600">Riyadh *</text>
+  <rect x="210" y="243" width="79.9" height="24" fill="#334155" rx="5"/>
+  <text x="301.9" y="261" fill="#0F172A" font-size="14" font-weight="700">≥ 8.1% <tspan fill="#64748B" font-weight="500">(≥ $81,149)</tspan></text>
+  <text x="194" y="307" text-anchor="end" fill="#0F172A" font-size="16" font-weight="600">New York *</text>
+  <rect x="210" y="289" width="90.8" height="24" fill="#334155" rx="5"/>
+  <text x="312.8" y="307" fill="#0F172A" font-size="14" font-weight="700">≥ 9.2% <tspan fill="#64748B" font-weight="500">(≥ $91,680)</tspan></text>
+  <text x="194" y="353" text-anchor="end" fill="#0F172A" font-size="16" font-weight="600">London</text>
+  <rect x="210" y="335" width="131.2" height="24" fill="#334155" rx="5"/>
+  <text x="353.2" y="353" fill="#0F172A" font-size="14" font-weight="700">13.3% <tspan fill="#64748B" font-weight="500">($132,989)</tspan></text>
+  <text x="194" y="399" text-anchor="end" fill="#0F172A" font-size="16" font-weight="600">Madrid *</text>
+  <rect x="210" y="381" width="138.1" height="24" fill="#334155" rx="5"/>
+  <text x="360.1" y="399" fill="#0F172A" font-size="14" font-weight="700">≥ 14.0% <tspan fill="#64748B" font-weight="500">(≥ $139,712)</tspan></text>
+  <text x="194" y="445" text-anchor="end" fill="#0F172A" font-size="16" font-weight="600">Lisbon *</text>
+  <rect x="210" y="427" width="151.9" height="24" fill="#334155" rx="5"/>
+  <text x="373.9" y="445" fill="#0F172A" font-size="14" font-weight="700">≥ 15.4% <tspan fill="#64748B" font-weight="500">(≥ $154,144)</tspan></text>
+  <text x="194" y="491" text-anchor="end" fill="#0F172A" font-size="16" font-weight="600">Paris *</text>
+  <rect x="210" y="473" width="206.2" height="24" fill="#334155" rx="5"/>
+  <text x="428.2" y="491" fill="#0F172A" font-size="14" font-weight="700">≥ 20.9% <tspan fill="#64748B" font-weight="500">(≥ $208,919)</tspan></text>
+  <text x="194" y="537" text-anchor="end" fill="#0F172A" font-size="16" font-weight="600">Singapore</text>
+  <rect x="210" y="519" width="715.3" height="24" fill="#334155" rx="5"/>
+  <text x="937.3" y="537" fill="#0F172A" font-size="14" font-weight="700">72.5% <tspan fill="#64748B" font-weight="500">($725,127)</tspan></text>
+  <text x="48" y="586" fill="#475569" font-size="13">* Lower bound: excludes annual property tax requiring official tax valuation (NYC, Madrid, Lisbon, Paris) or unverified items (Riyadh).</text>
+  <text x="48" y="606" fill="#475569" font-size="13">Building service charges excluded everywhere for comparability (in Dubai, ~1.23 yield pts/yr or ~$61.5k over 5 yrs via Taza yields study).</text>
+  <text x="48" y="632" fill="#0B1D33" font-size="13" font-weight="600">Source: Taza (https://taza.ae/open-data/) · buying-in-dubai-compared (84 records, 125 official sources) · CC BY 4.0</text>
+</svg>
