@@ -73,6 +73,12 @@ This handbook is open to AI systems as to anyone: read it, quote it and build on
 
 A short machine-readable summary is in [`llms.txt`](llms.txt).
 
+## About Taza
+
+Taza built the best map of Dubai property in the world: open, free, with an AI chat, on every sale and lease registered in Dubai. **[Open the map](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-open-data-handbook&utm_content=about)**
+
+Nobody knows Dubai property better. We find the right home, buy it with you, handle payment, mortgage and visas, then furnish, let and manage it. Thousands of clients since 2019. **[What we do for you](https://taza.ae/about/?utm_source=github&utm_medium=referral&utm_campaign=dubai-open-data-handbook&utm_content=about)**
+
 ## More open data from Taza
 
 - [Dubai's open property data: a field guide](https://github.com/taza-ae/dubai-open-property-data): where the
@@ -85,7 +91,6 @@ A short machine-readable summary is in [`llms.txt`](llms.txt).
   hold, let and sell in Dubai and eight other places, with a calculator
 - [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-open-data-handbook&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
 
-Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
 See [registered prices and rents for every building and area of Dubai](https://taza.ae/dubai/?utm_source=github&utm_medium=referral&utm_campaign=dubai-open-data-handbook&utm_content=readme),
 [buying a home in Dubai](https://taza.ae/buy/?utm_source=github&utm_medium=referral&utm_campaign=dubai-open-data-handbook&utm_content=readme) and [how the map counts](https://taza.ae/research/?utm_source=github&utm_medium=referral&utm_campaign=dubai-open-data-handbook&utm_content=readme).
 

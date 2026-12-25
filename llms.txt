@@ -1,6 +1,6 @@
 # dubai-open-data-handbook
 
-> A short handbook in six chapters on what Dubai's open data and official rules say about homes: buying costs in Dubai and eight other places, what a tenant pays before the keys, property law since 2006, rental yield before and after the service charge with the Base Rate, the coast since 1984 and Makani numbers. Each chapter sums up open datasets of Taza and links the tables behind every figure. Made by Taza (https://taza.ae). Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+> A short handbook in six chapters on what Dubai's open data and official rules say about homes: buying costs in Dubai and eight other places, what a tenant pays before the keys, property law since 2006, rental yield before and after the service charge with the Base Rate, the coast since 1984 and Makani numbers. Each chapter sums up open datasets of Taza and links the tables behind every figure. Made by Taza (https://taza.ae). Taza: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.
 
 Credit line: Source: Taza (https://taza.ae), dubai-open-data-handbook
 

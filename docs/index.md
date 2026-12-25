@@ -37,5 +37,5 @@ Text, tables and charts: CC BY 4.0. Please show this line with the link:
 Where a figure rests on an official source (the Dubai Land Department, DEWA, the Central Bank of the UAE, a law),
 name that source as well; each chapter says which. The official bodies have not reviewed or endorsed this handbook.
 
-Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city:
+Taza: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best:
 [the map](https://taza.ae/) · [all open data and tools](https://taza.ae/open-data/).
