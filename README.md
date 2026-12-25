@@ -8,8 +8,7 @@ A short handbook in six chapters on what Dubai's open data and official rules sa
 one or two of Taza's open datasets, with the main figures, a chart, what the figures leave out and links to the tables
 and official sources behind them.
 
-**[Read the chapters](docs/index.md)** · [Edition on Read the Docs](https://dubai-open-data-handbook.readthedocs.io/) ·
-[How to credit](#how-to-credit)
+**[Read the chapters](docs/index.md)** · [How to credit](#how-to-credit)
 
 [![Rental yield before and after the service charge in 26 areas of Dubai](docs/img/dubai-net-yields-service-charge-drag.svg)](docs/05-net-yields-and-eibor.md)
 
@@ -25,7 +24,8 @@ and official sources behind them.
 | [6. Where the tables are](docs/04-open-data-catalog.md) | The datasets, studies and libraries behind the chapters | |
 
 Other files: [`docs/img/`](docs/img/) holds the five charts as SVG; `mkdocs.yml`, `.readthedocs.yaml` and
-`requirements.txt` build the online edition on Read the Docs; [`tools/timeline_chart.py`](tools/timeline_chart.py)
+`requirements.txt` build an [edition on Read the Docs](https://dubai-open-data-handbook.readthedocs.io/), which is rebuilt by
+hand and can lag behind the chapters here; [`tools/timeline_chart.py`](tools/timeline_chart.py)
 draws the chart of chapter 3.
 
 ## Build it yourself
