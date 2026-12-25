@@ -37,7 +37,7 @@ of these bodies has reviewed or endorsed this handbook; their names are used onl
 
 ## What these licences do not cover
 
-The website taza.ae, its pages, its data files, its design, the name Taza and its pictures, including `img/cover.png` and the social preview picture, are not covered by these licences; the site's own terms apply there:
+The website taza.ae, its pages, its data files, its design, the name Taza and its pictures, including `img/cover.png`, `docs/img/taza-wordmark.png` and the social preview picture, are not covered by these licences; the site's own terms apply there:
 https://taza.ae/terms/
 
 ## No warranty
