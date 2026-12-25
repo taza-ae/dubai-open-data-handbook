@@ -54,19 +54,19 @@
   <text x="1070.0" y="399" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">14.8% · AED 4,795.25</text>
   <rect x="48" y="438" width="352" height="140" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" rx="12"/>
   <rect x="48" y="438" width="8" height="140" fill="#0B1D33" rx="4"/>
-  <text x="68" y="466" fill="#0B1D33" font-size="14" font-weight="700">Rent Paid Ahead — AED 21,250.00 (65.8%)</text>
+  <text x="68" y="466" fill="#0B1D33" font-size="14" font-weight="700">Rent Paid Ahead: AED 21,250.00 (65.8%)</text>
   <text x="68" y="496" fill="#334155" font-size="13">• First quarterly cheque (1 of 4)</text>
   <text x="68" y="524" fill="#334155" font-size="13">• Residential rent is VAT-exempt (UAE MoF)</text>
   <text x="68" y="552" fill="#334155" font-size="13">• Remaining 3 cheques post-dated over Year 1</text>
   <rect x="424" y="438" width="352" height="140" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" rx="12"/>
   <rect x="424" y="438" width="8" height="140" fill="#0D9488" rx="4"/>
-  <text x="444" y="466" fill="#0D9488" font-size="14" font-weight="700">Comes Back Later — AED 6,250.00 (19.4%)</text>
+  <text x="444" y="466" fill="#0D9488" font-size="14" font-weight="700">Comes Back Later: AED 6,250.00 (19.4%)</text>
   <text x="444" y="496" fill="#334155" font-size="13">• Security deposit: AED 4,250 (Law 26/2007, art. 20)</text>
   <text x="444" y="524" fill="#334155" font-size="13">• DEWA deposit: AED 2,000 (refunded after final bill)</text>
   <text x="444" y="552" fill="#334155" font-size="13">• Note: DEWA move-out fee is AED 145 (small meter)</text>
   <rect x="800" y="438" width="352" height="140" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" rx="12"/>
   <rect x="800" y="438" width="8" height="140" fill="#F97316" rx="4"/>
-  <text x="820" y="466" fill="#F97316" font-size="14" font-weight="700">Non-Refundable — AED 4,795.25 (14.8%)</text>
+  <text x="820" y="466" fill="#F97316" font-size="14" font-weight="700">Non-Refundable: AED 4,795.25 (14.8%)</text>
   <text x="820" y="496" fill="#334155" font-size="13">• Broker commission (5% + 5% VAT): AED 4,462.50</text>
   <text x="820" y="524" fill="#334155" font-size="13">• Ejari online: AED 177.75 (AED 220 at trustee)</text>
   <text x="820" y="552" fill="#334155" font-size="13">• DEWA activation: AED 155 (125+10+10+10)</text>
