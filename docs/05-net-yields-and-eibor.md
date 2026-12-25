@@ -1,14 +1,50 @@
-# 5. Net Rental Yields & UAE EIBOR Mortgage Sensitivity
+# 4. Rental yield and the Base Rate
 
-Matching **15,327 registered Dubai Land Department (DLD) sales** and **59,819 Ejari leases** across **659 apartment buildings** and 26 communities (Dec 2025 – Nov 2026):
+## Yield before and after the service charge
 
-- **Citywide gross yield:** 7.05% → **net yield after DLD Mollak service charges:** **5.85%** (−1.20 pp, or 16.4% of gross rent; median service charge 17.55 AED/sq ft).
-- **Area dispersion:** From **7.01% net** in Dubai Silicon Oasis to **3.92% net** on Palm Jumeirah (where service charges absorb 20.9% of gross rent).
-- **Same-building cost stickiness (2025–2026):** Across 652 matched buildings, new rents fell −6.3% while service charges rose +5.3% (85.9% saw service charges outpace rents).
-- **UAE Base Rate & EIBOR:** CBUAE Base Rate stood at **4.15%** on 10 December 2026 (21 policy changes since July 2020). On an AED 1,000,000 25-year mortgage, moving from 5% to 6% adds **+AED 597/month (+10.2%)**.
+In the 12 months to 30 November 2026, Taza matched 15,327 registered sales and 59,819 registered rental contracts in
+659 finished apartment buildings of Dubai, building by building and by number of bedrooms, and set them against the
+service charge approved for each building.
 
-![Dubai Gross vs Net Rental Yields](img/dubai-net-yields-service-charge-drag.svg)
+| | Before the service charge | After it |
+|---|---:|---:|
+| All sizes | 7.05% | **5.85%** |
+| Studio | 7.84% | 6.63% |
+| One bedroom | 6.96% | 5.71% |
+| Two bedrooms | 6.21% | 5.12% |
+| Three bedrooms | 5.52% | 4.65% |
 
-- **Full Net Yields Study:** [https://taza.ae/research/dubai-net-yields-2026/](https://taza.ae/research/dubai-net-yields-2026/) (DOI: `10.5281/zenodo.25164676`)
-- **UAE EIBOR Study:** [https://taza.ae/research/uae-eibor-mortgage-payment/](https://taza.ae/research/uae-eibor-mortgage-payment/) (DOI: `10.5281/zenodo.25594603`)
-- **Service Charges vs. Rents:** [https://taza.ae/research/dubai-service-charges-against-rents/](https://taza.ae/research/dubai-service-charges-against-rents/)
+- The service charge takes 1.20 points of yield, or 16.4% of the rent. The median charge is AED 17.55 per sq ft a
+  year, against a median price of AED 1,623 and a median rent of AED 108.7 per sq ft.
+- 375 of the 659 buildings yield 7% or more before the charge and 87 after it.
+- Of the 26 areas with enough records to be shown, Dubai Silicon Oasis is highest after the charge (7.01%) and Palm
+  Jumeirah lowest (3.92%, where the charge takes 20.9% of the rent).
+
+[![Rental yield before and after the service charge in 26 areas of Dubai](img/dubai-net-yields-service-charge-drag.svg)](img/dubai-net-yields-service-charge-drag.svg)
+
+**What net means here.** Only the building service charge is deducted. Vacancy, letting fees, repairs, insurance and
+loan interest are not. The figures are medians of the records, not a forecast and not the return of a particular home.
+
+## Service charges against rents
+
+In the same buildings from one year to the next: from 2021 to 2026 rents on new leases rose 71.0% and the service
+charge 15.3% (364 buildings). From 2025 to 2026 the service charge rose 5.3% while rents on new leases fell 6.3%
+(652 buildings); in 85.9% of those buildings the charge rose faster than the rent. This is the change in these
+buildings, not in all of Dubai.
+
+## The Base Rate and a loan payment
+
+The Base Rate of the Central Bank of the UAE is 4.15% since 10 December 2026; the dataset holds its 21 levels since
+July 2020, each with its announcement. On a loan of AED 1,000,000 over 25 years, a move from 5% to 6% adds AED 597 to
+the monthly payment, 10.2%, by the standard level-payment formula.
+
+## Tables and sources
+
+- [dubai-net-rental-yields](https://github.com/taza-ae/dubai-net-rental-yields): city and area tables. Study:
+  [Dubai net rental yields](https://taza.ae/research/dubai-net-yields-2026/).
+- [dubai-service-charges-vs-rents](https://github.com/taza-ae/dubai-service-charges-vs-rents). Study:
+  [service charges against rents](https://taza.ae/research/dubai-service-charges-against-rents/).
+- [uae-eibor](https://github.com/taza-ae/uae-eibor), with a [calculator](https://taza-ae.github.io/uae-eibor/). Study:
+  [EIBOR and a mortgage payment](https://taza.ae/research/uae-eibor-mortgage-payment/).
+- Records: Dubai Land Department open data (sales, Ejari rental contracts, the service-charge register). Base Rate:
+  Central Bank of the UAE.

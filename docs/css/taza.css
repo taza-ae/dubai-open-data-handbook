@@ -1,0 +1,15 @@
+/* taza.ae look over the Read the Docs theme */
+.wy-side-nav-search,.wy-nav-top{background:linear-gradient(180deg,rgb(16,42,82),rgb(9,74,104))}
+.wy-side-nav-search>a img.logo,.wy-side-nav-search .wy-dropdown>a img.logo{width:150px;height:auto;margin:10px auto 6px;padding:0;border-radius:0;background:transparent}
+.wy-nav-side{background:#0f2a3d}
+.wy-menu-vertical a{color:#cfe8ee}
+.wy-menu-vertical a:hover{background:#12304d}
+.wy-menu-vertical li.current>a,.wy-menu-vertical li.toctree-l1.current>a{color:#0f2a3d}
+.wy-nav-content{max-width:880px}
+.wy-nav-content-wrap,.wy-body-for-nav{background:#f7fafb}
+body,.rst-content{color:#0f2a3d}
+a,.rst-content a{color:#257de0}
+.rst-content h1,.rst-content h2,.rst-content h3{color:#0f2a3d}
+.rst-content img{max-width:100%;height:auto}
+.rst-content .wy-table-responsive table td,.rst-content .wy-table-responsive table th{white-space:normal}
+.rst-content table.docutils td,.rst-content table.docutils th{font-size:.92em}

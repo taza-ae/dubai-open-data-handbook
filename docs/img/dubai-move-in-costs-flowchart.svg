@@ -61,7 +61,7 @@
   <rect x="424" y="438" width="352" height="140" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" rx="12"/>
   <rect x="424" y="438" width="8" height="140" fill="#0D9488" rx="4"/>
   <text x="444" y="466" fill="#0D9488" font-size="14" font-weight="700">Comes Back Later — AED 6,250.00 (19.4%)</text>
-  <text x="444" y="496" fill="#334155" font-size="13">• Landlord security deposit: AED 4,250 (Law 26/2007 art. 20)</text>
+  <text x="444" y="496" fill="#334155" font-size="13">• Security deposit: AED 4,250 (Law 26/2007, art. 20)</text>
   <text x="444" y="524" fill="#334155" font-size="13">• DEWA deposit: AED 2,000 (refunded after final bill)</text>
   <text x="444" y="552" fill="#334155" font-size="13">• Note: DEWA move-out fee is AED 145 (small meter)</text>
   <rect x="800" y="438" width="352" height="140" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" rx="12"/>

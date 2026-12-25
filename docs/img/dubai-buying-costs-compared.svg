@@ -50,6 +50,6 @@
   <rect x="210" y="519" width="715.3" height="24" fill="#334155" rx="5"/>
   <text x="937.3" y="537" fill="#0F172A" font-size="14" font-weight="700">72.5% <tspan fill="#64748B" font-weight="500">($725,127)</tspan></text>
   <text x="48" y="586" fill="#475569" font-size="13">* Lower bound: excludes annual property tax requiring official tax valuation (NYC, Madrid, Lisbon, Paris) or unverified items (Riyadh).</text>
-  <text x="48" y="606" fill="#475569" font-size="13">Building service charges excluded everywhere for comparability (in Dubai, ~1.23 yield pts/yr or ~$61.5k over 5 yrs via Taza yields study).</text>
+  <text x="48" y="606" fill="#475569" font-size="13">Building service charges are left out everywhere: no place has an official figure. Dubai's would add about $61,500 over the five years (Taza's yields study).</text>
   <text x="48" y="632" fill="#0B1D33" font-size="13" font-weight="600">Source: Taza (https://taza.ae/open-data/) · buying-in-dubai-compared (84 records, 125 official sources) · CC BY 4.0</text>
 </svg>

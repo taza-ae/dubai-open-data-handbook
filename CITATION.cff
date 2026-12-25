@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Source: Taza (https://taza.ae), dubai-open-data-handbook. If you use this work in an app, website or AI product, please link to https://taza.ae."
+type: dataset
+title: "Dubai open property data and rules: a handbook"
+abstract: >-
+  A short handbook in six chapters on what Dubai's open data and official rules say about homes: taxes and fees
+  to buy, hold, let and sell in Dubai and eight other places, what a tenant pays before the keys, property laws
+  since 2006, rental yield before and after the service charge with the Base Rate, the coast as satellites saw
+  it, and Makani numbers. Each chapter is a summary of one of Taza's open datasets, with its figures, a chart
+  and links to the tables behind them.
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+    email: "info@taza.ae"
+version: "1.0.0"
+date-released: "2026-12-25"
+url: "https://taza.ae/"
+repository-code: "https://github.com/taza-ae/dubai-open-data-handbook"
+license: CC-BY-4.0
+keywords:
+  - Dubai
+  - UAE
+  - open data
+  - handbook
+  - property
+  - real estate
+  - rental yield
+  - tenancy
+  - property law
+  - Makani

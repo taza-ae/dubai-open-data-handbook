@@ -1,0 +1,83 @@
+{
+  "title": "Dubai open property data and rules: a handbook",
+  "upload_type": "publication",
+  "publication_type": "book",
+  "description": "<p>A short handbook in six chapters on what Dubai's open data and official rules say about homes: taxes and fees to buy, hold, let and sell in Dubai and eight other places, what a tenant pays before the keys, property laws since 2006, rental yield before and after the service charge with the Base Rate, the coast as satellites saw it, and Makani numbers. Each chapter is a summary of one of Taza's open datasets, with its figures, a chart and links to the tables behind them.</p><p>The chapters rest on open data of the Dubai Land Department, official fee pages and laws, announcements of the Central Bank of the UAE, and Landsat (USGS) and Sentinel-2 (Copernicus) pictures, as named in each chapter. None of the official bodies named in the chapters has reviewed or endorsed this work.</p><p><a href=\"https://taza.ae/\">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.</p>",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "Dubai",
+    "UAE",
+    "open data",
+    "handbook",
+    "property",
+    "real estate",
+    "rental yield",
+    "tenancy",
+    "property law",
+    "Makani"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://dubai-open-data-handbook.readthedocs.io/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/taza-ae/buying-in-dubai-compared",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/taza-ae/dubai-move-in-costs",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/taza-ae/dubai-property-law-timeline",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/taza-ae/dubai-net-rental-yields",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/taza-ae/uae-eibor",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/taza-ae/dubai-coastline",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/taza-ae/dubai-islands",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/taza-ae/makani",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://taza.ae/open-data/",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/taza-ae",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    }
+  ]
+}
